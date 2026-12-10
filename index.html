@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كشري الحارة | منيو وأوقات وطلبات</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a href="#top" class="brand"><img src="logo.svg" alt="شعار كشري الحارة" width="56" height="56"> <span>كشري الحارة</span></a>
+  <nav>
+    <ul class="nav">
+      <li><a href="#menu">المنيو</a></li>
+      <li><a href="#prices">الأسعار</a></li>
+      <li><a href="#hours">المواعيد</a></li>
+      <li><a href="#order">اطلب</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img src="hero.svg" alt="طبق كشري بالعدس والأرز والمكرونة والتقلية" width="800" height="300">
+    <h1>كشري الحارة</h1>
+    <p>طبق كشري سخن من أيام زمان. فكرة مطعم وهمي بمنيو كامل وأسعار وأوقات شغل.</p>
+  </section>
+
+  <section id="menu" class="card">
+    <h2>المنيو</h2>
+    <ol type="I" class="menu">
+      <li>الأطباق الرئيسية
+        <ul type="square">
+          <li>كشري عادي</li>
+          <li>كشري سوبر بالحمص والشطة</li>
+          <li>كشري بالفراخ المشوية</li>
+        </ul>
+      </li>
+      <li>الإضافات
+        <ul type="circle">
+          <li>تقلية زيادة</li>
+          <li>دقة وشطة</li>
+          <li>صلصة حارة</li>
+        </ul>
+      </li>
+      <li>الحلو
+        <ol type="a">
+          <li>أرز بلبن</li>
+          <li>مهلبية</li>
+        </ol>
+      </li>
+    </ol>
+  </section>
+
+  <section id="prices" class="card">
+    <h2>الأسعار</h2>
+    <table class="prices">
+      <caption>أسعار الأحجام (بالجنيه)</caption>
+      <tr><th rowspan="2">الصنف</th><th colspan="3">الحجم</th></tr>
+      <tr><th>صغير</th><th>وسط</th><th>كبير</th></tr>
+      <tr><td>كشري عادي</td><td>30</td><td>45</td><td>60</td></tr>
+      <tr><td>كشري سوبر</td><td>40</td><td>55</td><td>75</td></tr>
+      <tr><td>كشري بالفراخ</td><td>70</td><td>95</td><td>120</td></tr>
+      <tr><td>أرز بلبن</td><td colspan="3">25 للكوب</td></tr>
+    </table>
+    <p class="note">الأسعار تجريبية لفكرة الموقع.</p>
+  </section>
+
+  <section id="hours" class="card">
+    <h2>مواعيد الشغل</h2>
+    <table class="hours">
+      <caption>أيام الأسبوع</caption>
+      <tr><th>اليوم</th><th>من</th><th>إلى</th></tr>
+      <tr><td>السبت إلى الخميس</td><td>12 ظهراً</td><td>12 بعد منتصف الليل</td></tr>
+      <tr><td>الجمعة</td><td>1 ظهراً</td><td>2 بعد منتصف الليل</td></tr>
+    </table>
+  </section>
+
+  <section id="order" class="card">
+    <h2>اطلب</h2>
+    <p>جرّب جرس الطلب الجاهز، وشوف طابور الطلبات وهو بيمشي.</p>
+    <audio controls>
+      <source src="bell.mp3" type="audio/mpeg">
+      المتصفح لا يدعم الصوت.
+    </audio>
+    <video controls width="480" poster="poster.svg" class="video">
+      <source src="queue.mp4" type="video/mp4">
+      المتصفح لا يدعم الفيديو.
+    </video>
+    <ul class="links">
+      <li><a href="https://maps.google.com/?q=Cairo" target="_blank" rel="noopener noreferrer">الموقع على الخريطة</a></li>
+      <li><a href="https://wa.me/" target="_blank" rel="noopener noreferrer"><img src="logo.svg" alt="اطلب واتساب" width="28" height="28"> اطلب على واتساب</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="foot"><p>كشري الحارة، مشروع تدريب HTML وCSS</p></footer>
+</body>
+</html>
